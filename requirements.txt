@@ -1,0 +1,10 @@
+streamlit
+pandas
+sib-api-v3-sdk
+email-validator
+requests
+beautifulsoup4
+google-generativeai
+configparser
+python-dotenv
+groq
